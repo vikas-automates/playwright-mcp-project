@@ -11,7 +11,7 @@ A project to demonstrate Playwright MCP server usage with Jenkins pipeline.
 
 1. Clone the repository:
    ```
-   git clone https://github.com/vikaskumarprofessional92/playwright-mcp-project.git
+   git clone https://github.com/vikas-automates/playwright-mcp-project.git
    cd playwright-mcp-project
    ```
 
